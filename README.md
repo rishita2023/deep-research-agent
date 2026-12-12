@@ -338,6 +338,14 @@ interface StreamingEvent {
 
 ## 🧪 Testing
 
+### Running tests
+
+Run the test suite with pytest using uv:
+
+```bash
+uv run --with pytest pytest -q
+```
+
 ### Development Testing
 
 ```bash
